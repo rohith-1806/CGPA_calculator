@@ -123,8 +123,12 @@ Official university results, regulations, amendments, and examination notificati
 
 ## 👨‍💻 Project Developed by
 
-** Perumalla Rohith**
-
+<p align="center">
+  <strong>Developed with ❤️ by Rohith</strong>
+  <br/>
+  <a href="https://github.com/rohith-1806">GitHub</a> •
+  <a href="https://rohith06-portfolio.netlify.app/">Portfolio</a>
+</p>
 ---
 
 <div align="center">
